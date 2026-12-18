@@ -1,0 +1,121 @@
+/* Стили сайта «Домашняя тренировка» */
+:root {
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+  --bg: #f5f7fb;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+header h1 { margin: 0; font-size: 28px; }
+header p { margin: 8px auto 0; max-width: 520px; color: #e0e7ff; }
+
+main { max-width: 720px; margin: 24px auto; padding: 0 16px; }
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
+
+.card h2 { margin: 0 0 4px; font-size: 20px; }
+
+.label { font-weight: 600; margin: 16px 0 8px; }
+
+/* Чекбоксы-«чипы» */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip input { position: absolute; opacity: 0; }
+.chip span {
+  display: inline-block;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 15px;
+  background: #fff;
+}
+.chip input:checked + span {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Ползунок */
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+/* Переключатели цели */
+.radios { display: flex; flex-direction: column; gap: 6px; }
+.radio input { accent-color: var(--accent); }
+.radio { cursor: pointer; }
+
+/* Кнопки */
+button {
+  margin-top: 18px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+button:hover { background: var(--accent-dark); }
+
+/* Результат */
+#result .ok {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+#result h3 { margin: 20px 0 8px; }
+#plan ul { margin: 0; padding-left: 22px; }
+#plan li { margin: 4px 0; }
+#plan details {
+  background: var(--card);
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+#plan details summary { font-weight: 600; }
+#plan details p { margin: 10px 0 2px; cursor: auto; }
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.hidden { display: none; }
+
+footer {
+  max-width: 720px;
+  margin: 8px auto 32px;
+  padding: 0 16px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}

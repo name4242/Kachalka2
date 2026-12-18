@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домашняя тренировка</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>💪 Домашняя тренировка</h1>
+  <p>Отметь, что есть под рукой, выбери время и цель — сайт соберёт готовый план.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Условия</h2>
+
+    <p class="label">Что есть из инвентаря:</p>
+    <div id="equipment" class="chips"></div>
+
+    <p class="label">Сколько есть времени: <output id="minutes-out">30</output> мин</p>
+    <input type="range" id="minutes" min="15" max="60" step="5" value="30">
+
+    <p class="label">Цель тренировки:</p>
+    <div id="goals" class="radios"></div>
+
+    <button id="build" type="button">Собрать тренировку</button>
+  </section>
+
+  <section id="result" class="hidden">
+    <div id="error" class="error hidden">
+      Ни одного упражнения не нашлось. Сними часть фильтров или измени цель.
+    </div>
+    <div id="plan"></div>
+    <button id="download" type="button">⬇ Скачать план в .txt</button>
+  </section>
+</main>
+
+<footer>Собрано автоматически по твоим условиям</footer>
+
+<script src="exercises.js"></script>
+<script src="workout.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
