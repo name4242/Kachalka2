@@ -26,6 +26,10 @@
     <p class="label">Цель тренировки:</p>
     <div id="goals" class="radios"></div>
 
+    <p class="label">Дополнительные фильтры:</p>
+    <label class="filter"><input type="checkbox" id="floor-filter"> У меня нет коврика — без упражнений на полу</label>
+    <label class="filter"><input type="checkbox" id="upper-filter"> Только верх тела</label>
+
     <button id="build" type="button">Собрать тренировку</button>
   </section>
 
@@ -34,7 +38,29 @@
       Ни одного упражнения не нашлось. Сними часть фильтров или измени цель.
     </div>
     <div id="plan"></div>
-    <button id="download" type="button">⬇ Скачать план в .txt</button>
+    <p id="save-confirmation" class="ok hidden">Тренировка сохранена в историю ✅</p>
+    <div class="row">
+      <button id="save" type="button">💾 Сохранить в историю</button>
+      <button id="download" type="button" class="secondary">⬇ Скачать план в .txt</button>
+    </div>
+
+    <section class="card timer-card">
+      <h2>⏱ Таймер</h2>
+      <div id="timer-display">00:45</div>
+      <div id="timer-presets" class="chips"></div>
+      <div class="row">
+        <button id="timer-start" type="button">Старт</button>
+        <button id="timer-reset" type="button" class="secondary">Сброс</button>
+      </div>
+      <p class="hint">Выбери длительность и жми «Старт» — в конце прозвучит сигнал.</p>
+    </section>
+  </section>
+
+  <section id="history" class="card">
+    <h2>📚 История и прогресс</h2>
+    <div id="history-list"></div>
+    <button id="clear-history" type="button" class="secondary">Очистить историю</button>
+    <p class="hint">История хранится в браузере этого устройства — на другом компьютере её не будет.</p>
   </section>
 </main>
 

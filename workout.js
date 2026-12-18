@@ -13,8 +13,11 @@ const GOALS = {
 
 const GROUPS = ["Ноги", "Грудь", "Спина", "Плечи", "Руки", "Пресс", "Кардио"];
 
-function filterExercises(available, goal) {
-  // Упражнения, для которых хватает инвентаря и подходит цель.
+// filters — необязательный объект с фильтрами:
+//   noFloor: true  — исключить упражнения, которые делаются на полу
+//   upperOnly: true — только верх тела (без ног и кардио)
+function filterExercises(available, goal, filters) {
+  filters = filters || {};
   const avail = new Set(available);
   return EXERCISES.filter(function (ex) {
     // какого инвентаря не хватает — если хоть что-то, упражнение не подходит
@@ -23,18 +26,22 @@ function filterExercises(available, goal) {
     }
     // при цели "форма" подходят все упражнения, иначе — по метке
     if (goal !== "форма" && !ex.goals.includes(goal)) return false;
+    // фильтр «нет коврика»: упражнения на полу исключаем
+    if (filters.noFloor && ex.floor) return false;
+    // фильтр «только верх тела»: без ног и кардио
+    if (filters.upperOnly && (ex.group === "Ноги" || ex.group === "Кардио")) return false;
     return true;
   });
 }
 
-function buildWorkout(available, minutes, goal) {
+function buildWorkout(available, minutes, goal, filters) {
   // Собирает план: разминка -> основная часть -> заминка.
   const avail = new Set(available);
   const warm = EXERCISES.filter(function (ex) {
     return ex.group === "Разминка" && ex.equipment.every(function (i) { return avail.has(i); });
   });
   const stretch = EXERCISES.filter(function (ex) { return ex.group === "Заминка"; });
-  const candidates = filterExercises(available, goal).filter(function (ex) {
+  const candidates = filterExercises(available, goal, filters).filter(function (ex) {
     return ex.group !== "Разминка" && ex.group !== "Заминка";
   });
   if (candidates.length === 0) return null;

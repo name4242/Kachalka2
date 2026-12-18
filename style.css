@@ -67,7 +67,11 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 .radio input { accent-color: var(--accent); }
 .radio { cursor: pointer; }
 
-/* Кнопки */
+/* Дополнительные фильтры */
+.filter { display: block; margin: 4px 0; cursor: pointer; }
+.filter input { accent-color: var(--accent); margin-right: 6px; }
+
+/* Кнопки: основная и второстепенная */
 button {
   margin-top: 18px;
   padding: 12px 24px;
@@ -79,6 +83,15 @@ button {
   cursor: pointer;
 }
 button:hover { background: var(--accent-dark); }
+button.secondary {
+  background: #fff;
+  color: var(--text);
+  border: 1px solid #d1d5db;
+}
+button.secondary:hover { background: #f3f4f6; }
+button.small { padding: 4px 12px; font-size: 13px; margin-top: 0; }
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* Результат */
 #result .ok {
@@ -101,6 +114,37 @@ button:hover { background: var(--accent-dark); }
 #plan details summary { font-weight: 600; }
 #plan details p { margin: 10px 0 2px; cursor: auto; }
 
+/* Строки «выполнено» и «отдых» у упражнений */
+.done-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0 10px;
+  padding: 0 14px;
+}
+.done-row label { cursor: pointer; font-size: 14px; }
+.done-row input { accent-color: #059669; margin-right: 6px; }
+
+/* Таймер */
+.timer-card { margin-top: 20px; }
+#timer-display {
+  font-size: 56px;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  margin: 8px 0 12px;
+}
+.hint { color: var(--muted); font-size: 13px; margin-bottom: 0; }
+
+/* История и прогресс */
+.progress-line { background: #eef2ff; border-radius: 10px; padding: 10px 14px; }
+.muted { color: var(--muted); }
+.history-entry summary { font-weight: 600; cursor: pointer; }
+.history-entry { border: 1px solid #e5e7eb; border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+.history-entry ul { margin: 10px 0; padding-left: 22px; }
+#history .hint { margin-top: 10px; }
+
 .error {
   background: #fef2f2;
   border: 1px solid #fecaca;
@@ -119,3 +163,6 @@ footer {
   font-size: 13px;
   text-align: center;
 }
+
+/* Кнопка отдыха у упражнения */
+.rest-btn { margin-top: 0; }
