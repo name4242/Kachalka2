@@ -2,7 +2,7 @@
 // Используется приложением (app.js), ничего не знает про интерфейс.
 
 // Инвентарь, который можно отметить в интерфейсе
-const EQUIPMENT = ["гантели", "резинки", "турник", "скакалка", "коврик"];
+const EQUIPMENT = ["гантели", "гири", "резинки", "турник", "скакалка", "коврик", "стул", "фитбол", "утяжелители"];
 
 // Цели тренировки: ключ -> подпись в интерфейсе
 const GOALS = {
@@ -14,8 +14,10 @@ const GOALS = {
 const GROUPS = ["Ноги", "Грудь", "Спина", "Плечи", "Руки", "Пресс", "Кардио"];
 
 // filters — необязательный объект с фильтрами:
-//   noFloor: true  — исключить упражнения, которые делаются на полу
+//   noFloor: true   — исключить упражнения, которые делаются на полу
 //   upperOnly: true — только верх тела (без ног и кардио)
+//   noJump: true    — без прыжков (тихая тренировка)
+//   easyOnly: true  — только простые упражнения (уровень «новичок»)
 function filterExercises(available, goal, filters) {
   filters = filters || {};
   const avail = new Set(available);
@@ -26,10 +28,10 @@ function filterExercises(available, goal, filters) {
     }
     // при цели "форма" подходят все упражнения, иначе — по метке
     if (goal !== "форма" && !ex.goals.includes(goal)) return false;
-    // фильтр «нет коврика»: упражнения на полу исключаем
     if (filters.noFloor && ex.floor) return false;
-    // фильтр «только верх тела»: без ног и кардио
     if (filters.upperOnly && (ex.group === "Ноги" || ex.group === "Кардио")) return false;
+    if (filters.noJump && ex.jump) return false;
+    if (filters.easyOnly && ex.level !== "новичок") return false;
     return true;
   });
 }
@@ -37,8 +39,12 @@ function filterExercises(available, goal, filters) {
 function buildWorkout(available, minutes, goal, filters) {
   // Собирает план: разминка -> основная часть -> заминка.
   const avail = new Set(available);
+  // разминка и заминка тоже уважают фильтры (например, «без прыжков»)
   const warm = EXERCISES.filter(function (ex) {
-    return ex.group === "Разминка" && ex.equipment.every(function (i) { return avail.has(i); });
+    if (ex.group !== "Разминка") return false;
+    if (!ex.equipment.every(function (i) { return avail.has(i); })) return false;
+    if (filters && filters.noJump && ex.jump) return false;
+    return true;
   });
   const stretch = EXERCISES.filter(function (ex) { return ex.group === "Заминка"; });
   const candidates = filterExercises(available, goal, filters).filter(function (ex) {

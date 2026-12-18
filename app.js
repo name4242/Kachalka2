@@ -161,6 +161,8 @@ document.getElementById("build").addEventListener("click", function () {
   const filters = {
     noFloor: filterChecked("floor-filter"),
     upperOnly: filterChecked("upper-filter"),
+    noJump: filterChecked("jump-filter"),
+    easyOnly: filterChecked("level-filter"),
   };
   const plan = buildWorkout(available, Number(minutesInput.value), goalKey, filters);
 

@@ -1,4 +1,4 @@
-// База упражнений (55 шт.)
+// База упражнений (67 шт.)
 const EXERCISES = [
  {
   "name": "Суставная разминка (круги руками, наклоны, вращения бёдрами)",
@@ -11,7 +11,9 @@ const EXERCISES = [
   "dur": 2,
   "scheme": "2 мин",
   "tip": "Делай плавно, без рывков, от головы к стопам.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Джампинг-джек",
@@ -24,7 +26,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3 мин",
   "tip": "Держи ровный темп, дыши носом.",
-  "floor": false
+  "floor": false,
+  "jump": true,
+  "level": "новичок"
  },
  {
   "name": "Бег на месте с высоким поднимом колен",
@@ -36,7 +40,9 @@ const EXERCISES = [
   "dur": 2,
   "scheme": "2 мин",
   "tip": "Спина прямая, колени поднимай до пояса.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Бёрпи",
@@ -49,7 +55,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×10",
   "tip": "Приземляйся мягко, на всю стопу.",
-  "floor": false
+  "floor": false,
+  "jump": true,
+  "level": "средний"
  },
  {
   "name": "Скалолаз",
@@ -61,7 +69,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×40 сек",
   "tip": "Пресс держи в напряжении, таз не задирай.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Прыжки со скакалкой",
@@ -76,7 +86,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×60 сек",
   "tip": "Крутите запястья, а не руки.",
-  "floor": false
+  "floor": false,
+  "jump": true,
+  "level": "новичок"
  },
  {
   "name": "Прыжки в приседе",
@@ -88,7 +100,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×15",
   "tip": "Мягко приземляйся, колени не заваливай внутрь.",
-  "floor": false
+  "floor": false,
+  "jump": true,
+  "level": "новичок"
  },
  {
   "name": "Бег на месте с захлёстом голени",
@@ -101,7 +115,9 @@ const EXERCISES = [
   "dur": 2,
   "scheme": "2×60 сек",
   "tip": "Пятки касаются ягодиц, темп средний.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Приседания",
@@ -114,7 +130,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×20",
   "tip": "Колени по линии носков, спина прямая.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Выпады вперёд",
@@ -127,19 +145,25 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12 на каждую ногу",
   "tip": "Колено задней ноги опускается почти до пола.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Болгарские выпады",
   "group": "Ноги",
-  "equipment": [],
+  "equipment": [
+   "стул"
+  ],
   "goals": [
    "сила"
   ],
   "dur": 4,
   "scheme": "3×10 на каждую ногу",
   "tip": "Заднюю ногу положи на стул, держи корпус вертикально.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Приседания с гантелями",
@@ -154,7 +178,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Гантели держи у плеч или вдоль корпуса.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Румынская тяга с гантелями",
@@ -168,7 +194,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Наклоняйся с прямой спиной, чувствуй растяжение задней поверхности бедра.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Ягодичный мостик",
@@ -181,12 +209,16 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×20",
   "tip": "В верхней точке сжимай ягодицы на 2 секунды.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Зашагивания на стул",
   "group": "Ноги",
-  "equipment": [],
+  "equipment": [
+   "стул"
+  ],
   "goals": [
    "сила",
    "форма"
@@ -194,7 +226,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×10 на каждую ногу",
   "tip": "Стул устойчивый, шагай без отталкивания опорной ногой.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Боковые выпады",
@@ -207,7 +241,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×10 на каждую ногу",
   "tip": "Носок ведущей ноги смотрит наружу.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Приседания с резинкой",
@@ -221,7 +257,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×20",
   "tip": "Резинка выше колен, разводи колени в стороны.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Отжимания",
@@ -234,7 +272,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Тело — одна линия, локти под 45 градусов к корпусу.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Отжимания от колен",
@@ -247,19 +287,25 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×10",
   "tip": "Упрощённый вариант: колени на полу, спина прямая.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Отжимания с ногами на возвышении",
   "group": "Грудь",
-  "equipment": [],
+  "equipment": [
+   "стул"
+  ],
   "goals": [
    "сила"
   ],
   "dur": 4,
   "scheme": "3×12",
   "tip": "Ноги на стуле или диване, чем выше — тем тяжелее.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Жим гантелей лёжа на полу",
@@ -273,7 +319,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Локти опускай до угла чуть ниже 90 градусов.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Жим от груди с резинкой",
@@ -288,7 +336,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Закрепи резинку за спину на уровне лопаток.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Подтягивания",
@@ -302,7 +352,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×8",
   "tip": "Хват чуть шире плеч, лопатки сводим к позвоночнику.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Тяга гантели в наклоне",
@@ -316,7 +368,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12 на каждую руку",
   "tip": "Опирайся о стул, тяни гантель к поясу.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "«Супермен»",
@@ -329,7 +383,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×15",
   "tip": "Одновременно поднимай руки и ноги, задерживайся на 2 сек.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Тяга резинки сидя",
@@ -344,7 +400,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Резинку закрепи за ноги, спину держи ровно.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Жим гантелей вверх",
@@ -358,7 +416,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Не прогибай поясницу, жми чуть перед собой.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Махи гантелями в стороны",
@@ -373,7 +433,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Поднимай до уровня плеч, без рывков.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Отжимания «пика»",
@@ -385,7 +447,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×10",
   "tip": "Таз поднят вверх, голова идёт между рук.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Тяга резинки к подбородку",
@@ -400,7 +464,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Локти веди вверх и в стороны.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Сгибания на бицепс с гантелями",
@@ -414,7 +480,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Локти прижаты к корпусу, без раскачки.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Разгибания с гантелью из-за головы",
@@ -428,7 +496,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Локти смотрят вверх и не разъезжаются.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Сгибания на бицепс с резинкой",
@@ -442,7 +512,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Встань на резинку, держи натяжение в крайних точках.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Скручивания",
@@ -455,7 +527,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×20",
   "tip": "Поднимай лопатки, а не весь корпус, подбородок не к груди.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Планка",
@@ -468,7 +542,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×45 сек",
   "tip": "Ягодицы и пресс в напряжении, таз не провисает.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Боковая планка",
@@ -481,7 +557,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×30 сек на сторону",
   "tip": "Тело — прямая линия, опора на предплечье.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "«Велосипед»",
@@ -494,7 +572,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×40 сек",
   "tip": "Тянися локтем к противоположному колену.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Подъёмы ног лёжа",
@@ -506,7 +586,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×15",
   "tip": "Поясницу прижимай к полу, опускай ноги медленно.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Наклон к ногам сидя",
@@ -518,7 +600,9 @@ const EXERCISES = [
   "dur": 2,
   "scheme": "2 мин",
   "tip": "Тянись к носкам без рывков, дыша спокойно.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "«Кошка-корова» и растяжка трицепса",
@@ -530,7 +614,9 @@ const EXERCISES = [
   "dur": 2,
   "scheme": "2 мин",
   "tip": "По 1 минуте на каждое упражнение.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Выпады назад",
@@ -543,7 +629,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12 на каждую ногу",
   "tip": "Колено передней ноги не выходит за носок.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Сумо-приседания с гантелью",
@@ -557,7 +645,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Носки развёрнуты наружу, гантель держи перед собой.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Ягодичный мостик на одной ноге",
@@ -569,13 +659,16 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12 на каждую ногу",
   "tip": "Свободную ногу держи на весу, таз не перекашивай.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Зашагивания на стул с гантелями",
   "group": "Ноги",
   "equipment": [
-   "гантели"
+   "гантели",
+   "стул"
   ],
   "goals": [
    "сила",
@@ -584,7 +677,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×10 на каждую ногу",
   "tip": "Гантели вдоль корпуса, шаг без рывков.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Отжимания узким хватом",
@@ -596,7 +691,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Ладони под грудью, локти вдоль корпуса.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Тяга резинки в наклоне",
@@ -611,7 +708,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Встань на резинку, наклонись с прямой спиной.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Подъёмы гантелей перед собой",
@@ -626,7 +725,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Поднимай до уровня плеч, без рывков корпусом.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Разводка гантелей в наклоне",
@@ -640,12 +741,16 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Наклонись почти до горизонтали, разводи руки в стороны.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Обратные отжимания от стула",
   "group": "Руки",
-  "equipment": [],
+  "equipment": [
+   "стул"
+  ],
   "goals": [
    "сила",
    "форма"
@@ -653,7 +758,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Опускайся до угла в локтях 90 градусов, стул устойчивый.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "«Молотки» с гантелями",
@@ -667,7 +774,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×12",
   "tip": "Ладони смотрят друг на друга, локти прижаты.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Разгибания рук с резинкой",
@@ -681,7 +790,9 @@ const EXERCISES = [
   "dur": 4,
   "scheme": "3×15",
   "tip": "Закрепи резинку сверху или встань на неё и тяни вверх.",
-  "floor": false
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Сит-ап",
@@ -694,7 +805,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×15",
   "tip": "Поднимай корпус до вертикали, руками за головой шею не тяни.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Косые скручивания «дровосек»",
@@ -707,7 +820,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×12 на сторону",
   "tip": "Тянись рукой к противоположной ноге по диагонали.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "новичок"
  },
  {
   "name": "Планка с касанием плеч",
@@ -720,7 +835,9 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×20 касаний",
   "tip": "Корпус не качается, таз стабильный.",
-  "floor": true
+  "floor": true,
+  "jump": false,
+  "level": "средний"
  },
  {
   "name": "Выпады-прыжки «ножницы»",
@@ -733,6 +850,209 @@ const EXERCISES = [
   "dur": 3,
   "scheme": "3×12",
   "tip": "Меняй ноги в прыжке, приземляйся мягко.",
-  "floor": false
+  "floor": false,
+  "jump": true,
+  "level": "средний"
+ },
+ {
+  "name": "Гоблет-приседания с гирей",
+  "group": "Ноги",
+  "equipment": [
+   "гири"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 4,
+  "scheme": "3×15",
+  "tip": "Держи гирю перед грудью двумя руками, спина прямая.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Махи гирей",
+  "group": "Ноги",
+  "equipment": [
+   "гири"
+  ],
+  "goals": [
+   "сила",
+   "кардио",
+   "форма"
+  ],
+  "dur": 4,
+  "scheme": "3×20",
+  "tip": "Движение от бёдер, спина прямая, гиря летит до уровня груди.",
+  "floor": false,
+  "jump": false,
+  "level": "средний"
+ },
+ {
+  "name": "Жим гири вверх одной рукой",
+  "group": "Плечи",
+  "equipment": [
+   "гири"
+  ],
+  "goals": [
+   "сила"
+  ],
+  "dur": 4,
+  "scheme": "3×12 на руку",
+  "tip": "Корпус не отклоняйся назад, жми над головой.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Тяга гири в наклоне",
+  "group": "Спина",
+  "equipment": [
+   "гири"
+  ],
+  "goals": [
+   "сила"
+  ],
+  "dur": 4,
+  "scheme": "3×12 на руку",
+  "tip": "Опирайся о стул или колено, тяни гирю к поясу.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Скручивания на фитболе",
+  "group": "Пресс",
+  "equipment": [
+   "фитбол"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 3,
+  "scheme": "3×15",
+  "tip": "Поясница лежит на мяче, лопатки отрывай от него.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Планка на фитболе",
+  "group": "Пресс",
+  "equipment": [
+   "фитбол"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 3,
+  "scheme": "3×40 сек",
+  "tip": "Предплечья на мяче, тело — одна линия.",
+  "floor": false,
+  "jump": false,
+  "level": "средний"
+ },
+ {
+  "name": "Ягодичный мостик с ногами на фитболе",
+  "group": "Ноги",
+  "equipment": [
+   "фитбол"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 4,
+  "scheme": "3×15",
+  "tip": "Пятки на мяче, поднимай таз, сжимая ягодицы.",
+  "floor": true,
+  "jump": false,
+  "level": "средний"
+ },
+ {
+  "name": "Отжимания с руками на фитболе",
+  "group": "Грудь",
+  "equipment": [
+   "фитбол"
+  ],
+  "goals": [
+   "сила"
+  ],
+  "dur": 4,
+  "scheme": "3×10",
+  "tip": "Мяч добавляет неустойчивость — двигайся медленно.",
+  "floor": false,
+  "jump": false,
+  "level": "средний"
+ },
+ {
+  "name": "Выпады с утяжелителями",
+  "group": "Ноги",
+  "equipment": [
+   "утяжелители"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 4,
+  "scheme": "3×12 на каждую ногу",
+  "tip": "Утяжелители на голенях или в руках, шаг широкий.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Отведение ноги назад с утяжелителем",
+  "group": "Ноги",
+  "equipment": [
+   "утяжелители"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 4,
+  "scheme": "3×15 на ногу",
+  "tip": "Стоя, отводи прямую ногу назад, не прогибая поясницу.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Подъёмы на носки с утяжелителями",
+  "group": "Ноги",
+  "equipment": [
+   "утяжелители"
+  ],
+  "goals": [
+   "сила",
+   "форма"
+  ],
+  "dur": 3,
+  "scheme": "3×20",
+  "tip": "Верхняя точка — на цыпочках, пауза 1 секунда.",
+  "floor": false,
+  "jump": false,
+  "level": "новичок"
+ },
+ {
+  "name": "Планка с ногами на стуле",
+  "group": "Пресс",
+  "equipment": [
+   "стул"
+  ],
+  "goals": [
+   "сила"
+  ],
+  "dur": 3,
+  "scheme": "3×40 сек",
+  "tip": "Ноги на стуле, корпус ровный — сложнее обычной планки.",
+  "floor": true,
+  "jump": false,
+  "level": "средний"
  }
 ];
